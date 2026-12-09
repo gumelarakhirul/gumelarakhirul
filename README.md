@@ -89,12 +89,12 @@ I am developing strong full-stack and mobile engineering foundations while progr
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
+- Dec 9, 2026: pushed 1 commit to [gumelarakhirul/nusantaratv-bigdata-pipeline](https://github.com/gumelarakhirul/nusantaratv-bigdata-pipeline).
 - Dec 1, 2026: pushed 1 commit to [gumelarakhirul/simulasi-kebocoran-radiator-vr](https://github.com/gumelarakhirul/simulasi-kebocoran-radiator-vr).
 - Nov 30, 2026: pushed 1 commit to [gumelarakhirul/simulasi-kebocoran-radiator-vr](https://github.com/gumelarakhirul/simulasi-kebocoran-radiator-vr).
 - Nov 17, 2026: pushed 1 commit to [gumelarakhirul/nusantaratv-bigdata-pipeline](https://github.com/gumelarakhirul/nusantaratv-bigdata-pipeline).
 - Nov 16, 2026: pushed 1 commit to [gumelarakhirul/nusantaratv-bigdata-pipeline](https://github.com/gumelarakhirul/nusantaratv-bigdata-pipeline).
 - Nov 13, 2026: pushed 1 commit to [gumelarakhirul/nusantaratv-bigdata-pipeline](https://github.com/gumelarakhirul/nusantaratv-bigdata-pipeline).
-- Nov 11, 2026: pushed 1 commit to [gumelarakhirul/nusantaratv-bigdata-pipeline](https://github.com/gumelarakhirul/nusantaratv-bigdata-pipeline).
 <!-- AUTO:ACTIVITY:END -->
 
 ## Contribution Activity
