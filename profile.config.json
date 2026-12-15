@@ -3,37 +3,89 @@
   "profile": {
     "name": "Gumelar Akhirul Ramadhan",
     "username": "gumelarakhirul",
-    "headline": "Full-Stack Developer & Aspiring AI Engineer",
+    "headline": "Aspiring Data Scientist & Software Engineer",
     "affiliation": "Politeknik Astra",
     "location": "Bekasi, Indonesia",
     "status": "Software Engineering Student at ASTRAtech",
     "about": [
-      "I am an undergraduate student at Politeknik Astra with a strong interest in artificial intelligence, full-stack web development, and mobile application development.",
-      "I enjoy turning ideas into practical digital products while strengthening my foundations in software engineering, data, and intelligent systems. My long-term goal is to grow into an AI Engineer who builds reliable and useful technology."
+      "I'm Gumelar Akhirul Ramadhan, a software engineering student at Politeknik Astra in Bekasi, Indonesia. I build data pipelines, train machine learning models and develop web and mobile applications.",
+      "My projects explore questions I can test with data. How does label noise affect sentiment classification? How does a search heuristic change which nodes an algorithm visits? The projects below show the experiments and the software behind them."
     ]
   },
   "research": {
-    "primary": "Artificial Intelligence",
-    "direction": "Becoming an AI Engineer",
-    "themes": "AI / web systems / mobile applications",
-    "narrative": "I am developing strong full-stack and mobile engineering foundations while progressively exploring artificial intelligence. My direction is to connect reliable software engineering, structured data, and AI capabilities to create practical systems with real user value."
+    "primary": "Data Science",
+    "direction": "Applied Machine Learning",
+    "themes": "Data pipelines / models / applications",
+    "narrative": "I am exploring how choices made before training affect the behavior of a model. My restaurant review project compares class balance and label quality, while my workspace project connects model training to live predictions."
   },
   "focus": [
     {
-      "name": "Web Applications",
-      "description": "Building responsive full-stack products with maintainable interfaces, APIs, authentication, and data flows."
+      "name": "Data Science",
+      "description": "Evaluate classifiers on Indonesian text and use computer vision to study workspaces."
     },
     {
-      "name": "Mobile Applications",
-      "description": "Creating practical cross-platform mobile experiences with React Native and a product-focused approach."
+      "name": "Data Engineering",
+      "description": "Collect news articles, model topics and prepare data for analysis in Tableau."
     },
     {
-      "name": "Artificial Intelligence",
-      "description": "Strengthening the data, programming, and software foundations required to grow into an AI Engineer."
+      "name": "Software Engineering",
+      "description": "Build interactive algorithm visualizations, mobile interfaces and APIs."
     }
   ],
-  "projects": [],
+  "projects": [
+    {
+      "name": "News Pipeline",
+      "focus": "Data engineering",
+      "summary": "Follow a news article from collection through topic modeling to a Tableau dataset.",
+      "url": "https://github.com/gumelarakhirul/nusantaratv-bigdata-pipeline",
+      "homepage": "",
+      "heroLabel": "News Pipeline"
+    },
+    {
+      "name": "Smart Workspace",
+      "focus": "Computer vision",
+      "summary": "Connect a YOLO11 training notebook to a real-time detection script.",
+      "url": "https://github.com/gumelarakhirul/SmartWorkspace-Detection-YOLO11",
+      "homepage": "",
+      "heroLabel": "Smart Workspace"
+    },
+    {
+      "name": "Review Sentiment",
+      "focus": "Natural language processing",
+      "summary": "Explore how class imbalance and label noise affect a logistic regression classifier.",
+      "url": "https://github.com/gumelarakhirul/MachineLearning-LogisticRegression-SentimentAnalysis",
+      "homepage": "",
+      "heroLabel": "Review Sentiment"
+    },
+    {
+      "name": "Search Visualizer",
+      "focus": "Algorithms",
+      "summary": "Trace which nodes a search algorithm visits and compare paths.",
+      "url": "https://github.com/gumelarakhirul/search-algorithm-visualizer",
+      "homepage": "",
+      "heroLabel": "Search Visualizer"
+    },
+    {
+      "name": "Fuzzy Inference",
+      "focus": "Decision systems",
+      "summary": "Compare three inference methods one calculation at a time.",
+      "url": "https://github.com/gumelarakhirul/fuzzy-inference-visualizer",
+      "homepage": "",
+      "heroLabel": "Fuzzy Inference"
+    },
+    {
+      "name": "Finance Tracker",
+      "focus": "Mobile engineering",
+      "summary": "Explore a personal finance interface built with React Native and Supabase.",
+      "url": "https://github.com/gumelarakhirul/finance-tracker-app",
+      "homepage": "",
+      "heroLabel": "Finance Tracker"
+    }
+  ],
   "techStack": [
+    "Python",
+    "scikit-learn",
+    "Apache Airflow",
     "TypeScript",
     "JavaScript",
     "SQL",
@@ -87,5 +139,5 @@
   "appearance": {
     "palette": "ocean"
   },
-  "footer": "Learning deeply, building consistently, and growing toward intelligent systems."
+  "footer": "Gumelar Akhirul Ramadhan | Data Science and Software Engineering"
 }

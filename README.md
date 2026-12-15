@@ -5,7 +5,7 @@
     <source media="(max-width: 760px)" srcset="./assets/hero/agent-console-bce841e0-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero/agent-console-bce841e0-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero/agent-console-bce841e0-light.svg">
-    <img src="./assets/hero/agent-console-bce841e0-dark.svg" alt="Gumelar Akhirul Ramadhan - Full-Stack Developer & Aspiring AI Engineer" width="100%">
+    <img src="./assets/hero/agent-console-bce841e0-dark.svg" alt="Gumelar Akhirul Ramadhan - Aspiring Data Scientist & Software Engineer" width="100%">
   </picture>
 </p>
 
@@ -18,24 +18,30 @@
 
 ## About Me
 
-I am an undergraduate student at Politeknik Astra with a strong interest in artificial intelligence, full-stack web development, and mobile application development.
+I'm Gumelar Akhirul Ramadhan, a software engineering student at Politeknik Astra in Bekasi, Indonesia. I build data pipelines, train machine learning models and develop web and mobile applications.
 
-I enjoy turning ideas into practical digital products while strengthening my foundations in software engineering, data, and intelligent systems. My long-term goal is to grow into an AI Engineer who builds reliable and useful technology.
+My projects explore questions I can test with data. How does label noise affect sentiment classification? How does a search heuristic change which nodes an algorithm visits? The projects below show the experiments and the software behind them.
+
+## Featured Work
+
+| Project | Focus | What to explore |
+| --- | --- | --- |
+| [**News Pipeline**](https://github.com/gumelarakhirul/nusantaratv-bigdata-pipeline) | Data engineering | Follow a news article from collection through topic modeling to a Tableau dataset. |
+| [**Smart Workspace**](https://github.com/gumelarakhirul/SmartWorkspace-Detection-YOLO11) | Computer vision | Connect a YOLO11 training notebook to a real-time detection script. |
+| [**Review Sentiment**](https://github.com/gumelarakhirul/MachineLearning-LogisticRegression-SentimentAnalysis) | Natural language processing | Explore how class imbalance and label noise affect a logistic regression classifier. |
+| [**Search Visualizer**](https://github.com/gumelarakhirul/search-algorithm-visualizer) | Algorithms | Trace which nodes a search algorithm visits and compare paths. |
+| [**Fuzzy Inference**](https://github.com/gumelarakhirul/fuzzy-inference-visualizer) | Decision systems | Compare three inference methods one calculation at a time. |
+| [**Finance Tracker**](https://github.com/gumelarakhirul/finance-tracker-app) | Mobile engineering | Explore a personal finance interface built with React Native and Supabase. |
 
 ## Current Focus
 
-| Area | What I am exploring |
-| --- | --- |
-| **Web Applications** | Building responsive full-stack products with maintainable interfaces, APIs, authentication, and data flows. |
-| **Mobile Applications** | Creating practical cross-platform mobile experiences with React Native and a product-focused approach. |
-| **Artificial Intelligence** | Strengthening the data, programming, and software foundations required to grow into an AI Engineer. |
-
-
-## AI Engineering Direction
-
-I am developing strong full-stack and mobile engineering foundations while progressively exploring artificial intelligence. My direction is to connect reliable software engineering, structured data, and AI capabilities to create practical systems with real user value.
+- **Data Science** ? Evaluate classifiers on Indonesian text and use computer vision to study workspaces.
+- **Data Engineering** ? Collect news articles, model topics and prepare data for analysis in Tableau.
+- **Software Engineering** ? Build interactive algorithm visualizations, mobile interfaces and APIs.
 
 ## Languages & Toolkit
+
+**Data and machine learning** ? Python ? scikit-learn ? Apache Airflow ? PostgreSQL ? Tableau ? YOLO11
 
 ### Languages
 
@@ -110,5 +116,5 @@ I am developing strong full-stack and mobile engineering foundations while progr
 ---
 
 <p align="center">
-  Learning deeply, building consistently, and growing toward intelligent systems.
+  Gumelar Akhirul Ramadhan | Data Science and Software Engineering
 </p>

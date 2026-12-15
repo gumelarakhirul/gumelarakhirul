@@ -11,3 +11,16 @@ portrait-source.*
 *.source.png
 *.source.jpg
 *.source.jpeg
+
+# Local configuration and generated files
+Thumbs.db
+!.env.sample
+!.env.template
+*.local.env
+*.p12
+*.pfx
+*.key
+npm-debug.log*
+coverage/
+.next/
+.expo/
