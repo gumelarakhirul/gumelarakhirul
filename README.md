@@ -95,12 +95,12 @@ My projects explore questions I can test with data. How does label noise affect 
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
-- Dec 15, 2026: created a branch in [gumelarakhirul/skills-introduction-to-codeql](https://github.com/gumelarakhirul/skills-introduction-to-codeql).
-- Dec 15, 2026: pushed 1 commit to [gumelarakhirul/First-Mobile-React-Native](https://github.com/gumelarakhirul/First-Mobile-React-Native).
-- Dec 15, 2026: pushed 1 commit to [gumelarakhirul/gumelarakhirul](https://github.com/gumelarakhirul/gumelarakhirul).
-- Dec 15, 2026: pushed 1 commit to [gumelarakhirul/repo-appservice-0920240027](https://github.com/gumelarakhirul/repo-appservice-0920240027).
-- Dec 15, 2026: pushed 1 commit to [gumelarakhirul/react-native-attendance-app](https://github.com/gumelarakhirul/react-native-attendance-app).
-- Dec 15, 2026: pushed 1 commit to [gumelarakhirul/PRG6_M4_P3_0920240027](https://github.com/gumelarakhirul/PRG6_M4_P3_0920240027).
+- Dec 15, 2026: pushed 1 commit to [gumelarakhirul/NaiveBayes](https://github.com/gumelarakhirul/NaiveBayes).
+- Dec 15, 2026: pushed 1 commit to [gumelarakhirul/ml-decision-tree-dataset-buah](https://github.com/gumelarakhirul/ml-decision-tree-dataset-buah).
+- Dec 15, 2026: created a branch in [gumelarakhirul/gumelarakhirul.github.io](https://github.com/gumelarakhirul/gumelarakhirul.github.io).
+- Dec 15, 2026: pushed 1 commit to [gumelarakhirul/API-dot.net](https://github.com/gumelarakhirul/API-dot.net).
+- Dec 15, 2026: pushed 1 commit to [gumelarakhirul/finance-tracker-app](https://github.com/gumelarakhirul/finance-tracker-app).
+- Dec 15, 2026: pushed 1 commit to [gumelarakhirul/nusantaratv-bigdata-pipeline](https://github.com/gumelarakhirul/nusantaratv-bigdata-pipeline).
 <!-- AUTO:ACTIVITY:END -->
 
 ## Contribution Activity
