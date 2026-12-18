@@ -95,12 +95,12 @@ My projects explore questions I can test with data. How does label noise affect 
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
-- Dec 15, 2026: pushed 1 commit to [gumelarakhirul/NaiveBayes](https://github.com/gumelarakhirul/NaiveBayes).
-- Dec 15, 2026: pushed 1 commit to [gumelarakhirul/ml-decision-tree-dataset-buah](https://github.com/gumelarakhirul/ml-decision-tree-dataset-buah).
-- Dec 15, 2026: created a branch in [gumelarakhirul/gumelarakhirul.github.io](https://github.com/gumelarakhirul/gumelarakhirul.github.io).
-- Dec 15, 2026: pushed 1 commit to [gumelarakhirul/API-dot.net](https://github.com/gumelarakhirul/API-dot.net).
-- Dec 15, 2026: pushed 1 commit to [gumelarakhirul/finance-tracker-app](https://github.com/gumelarakhirul/finance-tracker-app).
-- Dec 15, 2026: pushed 1 commit to [gumelarakhirul/nusantaratv-bigdata-pipeline](https://github.com/gumelarakhirul/nusantaratv-bigdata-pipeline).
+- Dec 18, 2026: closed issue [#1](https://github.com/gumelarakhirul/bank-marketing-random-forest/issues/1) in [gumelarakhirul/bank-marketing-random-forest](https://github.com/gumelarakhirul/bank-marketing-random-forest).
+- Dec 18, 2026: merged pull request [#2](https://github.com/gumelarakhirul/bank-marketing-random-forest) in [gumelarakhirul/bank-marketing-random-forest](https://github.com/gumelarakhirul/bank-marketing-random-forest).
+- Dec 18, 2026: opened pull request [#2](https://github.com/gumelarakhirul/bank-marketing-random-forest) in [gumelarakhirul/bank-marketing-random-forest](https://github.com/gumelarakhirul/bank-marketing-random-forest).
+- Dec 18, 2026: opened issue [#1](https://github.com/gumelarakhirul/bank-marketing-random-forest/issues/1) in [gumelarakhirul/bank-marketing-random-forest](https://github.com/gumelarakhirul/bank-marketing-random-forest).
+- Dec 18, 2026: merged pull request [#1](https://github.com/gumelarakhirul/mall-customer-clustering) in [gumelarakhirul/mall-customer-clustering](https://github.com/gumelarakhirul/mall-customer-clustering).
+- Dec 18, 2026: opened pull request [#1](https://github.com/gumelarakhirul/mall-customer-clustering) in [gumelarakhirul/mall-customer-clustering](https://github.com/gumelarakhirul/mall-customer-clustering).
 <!-- AUTO:ACTIVITY:END -->
 
 ## Contribution Activity
