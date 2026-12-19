@@ -95,12 +95,12 @@ My projects explore questions I can test with data. How does label noise affect 
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
-- Dec 18, 2026: closed issue [#1](https://github.com/gumelarakhirul/bank-marketing-random-forest/issues/1) in [gumelarakhirul/bank-marketing-random-forest](https://github.com/gumelarakhirul/bank-marketing-random-forest).
-- Dec 18, 2026: merged pull request [#2](https://github.com/gumelarakhirul/bank-marketing-random-forest) in [gumelarakhirul/bank-marketing-random-forest](https://github.com/gumelarakhirul/bank-marketing-random-forest).
-- Dec 18, 2026: opened pull request [#2](https://github.com/gumelarakhirul/bank-marketing-random-forest) in [gumelarakhirul/bank-marketing-random-forest](https://github.com/gumelarakhirul/bank-marketing-random-forest).
-- Dec 18, 2026: opened issue [#1](https://github.com/gumelarakhirul/bank-marketing-random-forest/issues/1) in [gumelarakhirul/bank-marketing-random-forest](https://github.com/gumelarakhirul/bank-marketing-random-forest).
-- Dec 18, 2026: merged pull request [#1](https://github.com/gumelarakhirul/mall-customer-clustering) in [gumelarakhirul/mall-customer-clustering](https://github.com/gumelarakhirul/mall-customer-clustering).
-- Dec 18, 2026: opened pull request [#1](https://github.com/gumelarakhirul/mall-customer-clustering) in [gumelarakhirul/mall-customer-clustering](https://github.com/gumelarakhirul/mall-customer-clustering).
+- Dec 18, 2026: pushed 1 commit to [gumelarakhirul/nusantaratv-bigdata-pipeline](https://github.com/gumelarakhirul/nusantaratv-bigdata-pipeline).
+- Dec 18, 2026: created a branch in [gumelarakhirul/pet-rescue-mobile](https://github.com/gumelarakhirul/pet-rescue-mobile).
+- Dec 18, 2026: pushed 1 commit to [gumelarakhirul/pet-rescue-api](https://github.com/gumelarakhirul/pet-rescue-api).
+- Dec 18, 2026: created a branch in [gumelarakhirul/Belajar-labelling-Machine-Learning](https://github.com/gumelarakhirul/Belajar-labelling-Machine-Learning).
+- Dec 18, 2026: pushed 1 commit to [gumelarakhirul/machine-learning-data-transformation](https://github.com/gumelarakhirul/machine-learning-data-transformation).
+- Dec 18, 2026: created a branch in [gumelarakhirul/MachineLearning-LogisticRegression-SentimentAnalysis](https://github.com/gumelarakhirul/MachineLearning-LogisticRegression-SentimentAnalysis).
 <!-- AUTO:ACTIVITY:END -->
 
 ## Contribution Activity
