@@ -96,11 +96,11 @@ My projects explore questions I can test with data. How does label noise affect 
 
 <!-- AUTO:ACTIVITY:START -->
 - Dec 18, 2026: pushed 1 commit to [gumelarakhirul/nusantaratv-bigdata-pipeline](https://github.com/gumelarakhirul/nusantaratv-bigdata-pipeline).
-- Dec 18, 2026: created a branch in [gumelarakhirul/pet-rescue-mobile](https://github.com/gumelarakhirul/pet-rescue-mobile).
-- Dec 18, 2026: pushed 1 commit to [gumelarakhirul/pet-rescue-api](https://github.com/gumelarakhirul/pet-rescue-api).
-- Dec 18, 2026: created a branch in [gumelarakhirul/Belajar-labelling-Machine-Learning](https://github.com/gumelarakhirul/Belajar-labelling-Machine-Learning).
-- Dec 18, 2026: pushed 1 commit to [gumelarakhirul/machine-learning-data-transformation](https://github.com/gumelarakhirul/machine-learning-data-transformation).
-- Dec 18, 2026: created a branch in [gumelarakhirul/MachineLearning-LogisticRegression-SentimentAnalysis](https://github.com/gumelarakhirul/MachineLearning-LogisticRegression-SentimentAnalysis).
+- Dec 18, 2026: created a branch in [gumelarakhirul/pet-rescue-api](https://github.com/gumelarakhirul/pet-rescue-api).
+- Dec 18, 2026: pushed 1 commit to [gumelarakhirul/-dotnet-crud-api_027](https://github.com/gumelarakhirul/-dotnet-crud-api_027).
+- Dec 18, 2026: pushed 1 commit to [gumelarakhirul/MachineLearning-LogisticRegression-SentimentAnalysis](https://github.com/gumelarakhirul/MachineLearning-LogisticRegression-SentimentAnalysis).
+- Dec 18, 2026: created a branch in [gumelarakhirul/presensi-mobile](https://github.com/gumelarakhirul/presensi-mobile).
+- Dec 18, 2026: pushed 1 commit to [gumelarakhirul/SkyRocket-Java-Force](https://github.com/gumelarakhirul/SkyRocket-Java-Force).
 <!-- AUTO:ACTIVITY:END -->
 
 ## Contribution Activity
