@@ -3,67 +3,67 @@
   "profile": {
     "name": "Gumelar Akhirul Ramadhan",
     "username": "gumelarakhirul",
-    "headline": "Aspiring Data Scientist & Software Engineer",
+    "headline": "Aspiring AI Engineer",
     "affiliation": "Politeknik Astra",
     "location": "Bekasi, Indonesia",
     "status": "Software Engineering Student at ASTRAtech",
     "about": [
-      "I'm Gumelar Akhirul Ramadhan, a software engineering student at Politeknik Astra in Bekasi, Indonesia. I build data pipelines, train machine learning models and develop web and mobile applications.",
-      "My projects explore questions I can test with data. How does label noise affect sentiment classification? How does a search heuristic change which nodes an algorithm visits? The projects below show the experiments and the software behind them."
+      "I'm Gumelar Akhirul Ramadhan, a Software Engineering student at Politeknik Astra. I build intelligent applications through machine learning, computer vision, natural language processing, and data engineering.",
+      "My focus is the full AI lifecycle: preparing data, training and evaluating models, connecting inference to applications, and building reproducible pipelines. I explore practical problems through experiments and software."
     ]
   },
   "research": {
-    "primary": "Data Science",
+    "primary": "AI Engineering",
     "direction": "Applied Machine Learning",
-    "themes": "Data pipelines / models / applications",
-    "narrative": "I am exploring how choices made before training affect the behavior of a model. My restaurant review project compares class balance and label quality, while my workspace project connects model training to live predictions."
+    "themes": "Computer vision / NLP / ML systems",
+    "narrative": "I work on practical AI problems, including real-time object detection, phishing classification, and Indonesian sentiment analysis. I am developing the engineering skills to make models reproducible, testable, and useful in applications."
   },
   "focus": [
     {
-      "name": "Data Science",
-      "description": "Evaluate classifiers on Indonesian text and use computer vision to study workspaces."
+      "name": "Computer Vision",
+      "description": "Train YOLO models, assess dataset quality, and connect object detection to live camera inference."
     },
     {
-      "name": "Data Engineering",
-      "description": "Collect news articles, model topics and prepare data for analysis in Tableau."
+      "name": "Natural Language Processing",
+      "description": "Explore Indonesian text classification, TF-IDF, topic modeling, and robust model evaluation."
     },
     {
-      "name": "Software Engineering",
-      "description": "Build interactive algorithm visualizations, mobile interfaces and APIs."
+      "name": "AI Systems & ML Engineering",
+      "description": "Connect models to applications and develop reproducible data pipelines with Python, Docker, Airflow, and PostgreSQL."
     }
   ],
   "projects": [
     {
-      "name": "News Pipeline",
-      "focus": "Data engineering",
-      "summary": "Follow a news article from collection through topic modeling to a Tableau dataset.",
-      "url": "https://github.com/gumelarakhirul/nusantaratv-bigdata-pipeline",
-      "homepage": "",
-      "heroLabel": "News Pipeline"
-    },
-    {
       "name": "Smart Workspace",
       "focus": "Computer vision",
-      "summary": "Connect a YOLO11 training notebook to a real-time detection script.",
+      "summary": "YOLO11 object detection for workspace equipment, with training, dataset checks and real-time camera inference.",
       "url": "https://github.com/gumelarakhirul/SmartWorkspace-Detection-YOLO11",
       "homepage": "",
       "heroLabel": "Smart Workspace"
     },
     {
+      "name": "PunyGuard",
+      "focus": "AI & Cybersecurity",
+      "summary": "Naive Bayes phishing URL classification with trained models, Punycode analysis, and a Python server.",
+      "url": "https://github.com/gumelarakhirul/NaiveBayes",
+      "homepage": "",
+      "heroLabel": "PunyGuard"
+    },
+    {
       "name": "Review Sentiment",
       "focus": "Natural language processing",
-      "summary": "Explore how class imbalance and label noise affect a logistic regression classifier.",
+      "summary": "Indonesian restaurant review classification using TF-IDF and logistic regression, including ROC-AUC and data quality experiments.",
       "url": "https://github.com/gumelarakhirul/MachineLearning-LogisticRegression-SentimentAnalysis",
       "homepage": "",
       "heroLabel": "Review Sentiment"
     },
     {
-      "name": "Search Visualizer",
-      "focus": "Algorithms",
-      "summary": "Trace which nodes a search algorithm visits and compare paths.",
-      "url": "https://github.com/gumelarakhirul/search-algorithm-visualizer",
+      "name": "News Pipeline",
+      "focus": "NLP & Data Engineering",
+      "summary": "Airflow, Docker, PostgreSQL and LDA topic modeling for an end-to-end news analytics pipeline.",
+      "url": "https://github.com/gumelarakhirul/nusantaratv-bigdata-pipeline",
       "homepage": "",
-      "heroLabel": "Search Visualizer"
+      "heroLabel": "News Pipeline"
     },
     {
       "name": "Fuzzy Inference",
@@ -74,33 +74,33 @@
       "heroLabel": "Fuzzy Inference"
     },
     {
-      "name": "Finance Tracker",
-      "focus": "Mobile engineering",
-      "summary": "Explore a personal finance interface built with React Native and Supabase.",
-      "url": "https://github.com/gumelarakhirul/finance-tracker-app",
+      "name": "Search Visualizer",
+      "focus": "Algorithms",
+      "summary": "Trace which nodes a search algorithm visits and compare paths.",
+      "url": "https://github.com/gumelarakhirul/search-algorithm-visualizer",
       "homepage": "",
-      "heroLabel": "Finance Tracker"
+      "heroLabel": "Search Visualizer"
     }
   ],
   "techStack": [
     "Python",
+    "PyTorch",
+    "YOLO11",
+    "OpenCV",
     "scikit-learn",
     "Apache Airflow",
-    "TypeScript",
-    "JavaScript",
-    "SQL",
-    "React",
-    "React Native",
-    "Next.js",
-    "Tailwind CSS",
-    "Node.js",
-    "NextAuth",
-    "Prisma",
+    "Docker",
     "PostgreSQL",
-    "SQL Server",
+    "SQL",
+    "Tableau",
     "Git",
     "GitHub Actions",
-    "Automation"
+    "TypeScript",
+    "JavaScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Prisma"
   ],
   "links": [
     {
@@ -139,5 +139,5 @@
   "appearance": {
     "palette": "ocean"
   },
-  "footer": "Gumelar Akhirul Ramadhan | Data Science and Software Engineering"
+  "footer": "Gumelar Akhirul Ramadhan | AI Engineering | Machine Learning & Intelligent Systems"
 }
