@@ -1,10 +1,10 @@
 {
-  "generator": "ai-engineering-v1",
-  "version": "e9c1c096",
+  "generator": "agent-console-ai-v1",
+  "version": "c0016997",
   "assets": {
-    "desktopDark": "ai-engineering-e9c1c096-desktopDark.svg",
-    "desktopLight": "ai-engineering-e9c1c096-desktopLight.svg",
-    "mobileDark": "ai-engineering-e9c1c096-mobileDark.svg",
-    "mobileLight": "ai-engineering-e9c1c096-mobileLight.svg"
+    "desktopDark": "agent-console-ai-c0016997-dark.svg",
+    "desktopLight": "agent-console-ai-c0016997-light.svg",
+    "mobileDark": "agent-console-ai-c0016997-mobile-dark.svg",
+    "mobileLight": "agent-console-ai-c0016997-mobile-light.svg"
   }
 }

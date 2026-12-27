@@ -2,11 +2,11 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/hero/ai-engineering-e9c1c096-mobileDark.svg">
-    <source media="(max-width: 760px)" srcset="./assets/hero/ai-engineering-e9c1c096-mobileLight.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero/ai-engineering-e9c1c096-desktopDark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero/ai-engineering-e9c1c096-desktopLight.svg">
-    <img src="./assets/hero/ai-engineering-e9c1c096-desktopDark.svg" alt="Gumelar Akhirul Ramadhan — Aspiring AI Engineer" width="100%">
+    <source media="(max-width: 760px) and (prefers-color-scheme: dark)" srcset="./assets/hero/agent-console-ai-c0016997-mobile-dark.svg">
+    <source media="(max-width: 760px)" srcset="./assets/hero/agent-console-ai-c0016997-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero/agent-console-ai-c0016997-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero/agent-console-ai-c0016997-light.svg">
+    <img src="./assets/hero/agent-console-ai-c0016997-dark.svg" alt="Gumelar Akhirul Ramadhan — Aspiring AI Engineer" width="100%">
   </picture>
 </p>
 
