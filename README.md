@@ -61,12 +61,12 @@ I work on practical AI problems, including real-time object detection, phishing 
 ## Recent public activity
 
 <!-- AUTO:ACTIVITY:START -->
+- Dec 27, 2026: pushed 1 commit to [gumelarakhirul/gumelarakhirul](https://github.com/gumelarakhirul/gumelarakhirul).
 - Dec 18, 2026: pushed 1 commit to [gumelarakhirul/nusantaratv-bigdata-pipeline](https://github.com/gumelarakhirul/nusantaratv-bigdata-pipeline).
 - Dec 18, 2026: created a branch in [gumelarakhirul/pet-rescue-api](https://github.com/gumelarakhirul/pet-rescue-api).
 - Dec 18, 2026: pushed 1 commit to [gumelarakhirul/-dotnet-crud-api_027](https://github.com/gumelarakhirul/-dotnet-crud-api_027).
 - Dec 18, 2026: pushed 1 commit to [gumelarakhirul/MachineLearning-LogisticRegression-SentimentAnalysis](https://github.com/gumelarakhirul/MachineLearning-LogisticRegression-SentimentAnalysis).
 - Dec 18, 2026: created a branch in [gumelarakhirul/presensi-mobile](https://github.com/gumelarakhirul/presensi-mobile).
-- Dec 18, 2026: pushed 1 commit to [gumelarakhirul/SkyRocket-Java-Force](https://github.com/gumelarakhirul/SkyRocket-Java-Force).
 <!-- AUTO:ACTIVITY:END -->
 
 ## Contribution activity
